@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的毕业纪念</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      background: #f5f1e8;
+      color: #333;
+      text-align: center;
+    }
+
+    .box {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 18px;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    video {
+      width: 100%;
+      max-width: 680px;
+      margin-top: 20px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+      background: #000;
+    }
+
+    .tip {
+      margin-top: 22px;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1>我们的毕业纪念</h1>
+
+    <p>
+      手机轻触毕业册里的 NFC，打开这段属于我们的回忆。
+    </p>
+
+    <!-- 
+      这里是视频播放区域。
+      你只需要把自己的视频改名为 video.mp4，
+      然后和这个 index.html 放在一起上传到 GitHub。
+    -->
+    <video controls poster="cover.jpg">
+      <source src="video.mp4" type="video/mp4">
+      你的手机浏览器不支持视频播放。
+    </video>
+
+    <p class="tip">
+      如果视频没有自动播放，请点击视频中间的播放按钮。
+    </p>
+  </div>
+</body>
+</html>
